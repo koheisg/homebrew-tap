@@ -4,7 +4,7 @@ cask "emacx" do
 
   url "https://github.com/koheisg/emacx/releases/download/v#{version}/Emacx-#{version}.zip"
   name "Emacx"
-  desc "Menu bar app adding missing Emacs-style keybindings and clipboard history"
+  desc "Menu bar app adding missing Emacs-style keybindings"
   homepage "https://github.com/koheisg/emacx"
 
   depends_on macos: :ventura
