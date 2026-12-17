@@ -1,6 +1,6 @@
 cask "emacx" do
-  version "0.2.0"
-  sha256 "0621a20d805688e691cdc7d63895ba7bc94d88ea6df63538c952f9158a32e664"
+  version "0.2.1"
+  sha256 "bcb698bb82013c5191665c682dc0d3242664e030d2f88c8a00ac7c597aba5db3"
 
   url "https://github.com/koheisg/emacx/releases/download/v#{version}/Emacx-#{version}.zip"
   name "Emacx"
